@@ -56,6 +56,16 @@ services:
       - redis_data:/data
     restart: unless-stopped
 
+  prometheus:
+    image: prom/prometheus:v2.53.1
+    ports:
+      - "${HOST_PROMETHEUS_PORT}:${PROMETHEUS_PORT}"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+    depends_on:
+      - api
+    restart: unless-stopped
+
   ai-agent:
     build:
       context : ./ai_engine
