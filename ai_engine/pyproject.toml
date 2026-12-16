@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "ai-engine"
+version = "0.1.0"
+description = "Python AI Engine"
+authors = ["Monu Chaudhary <monuchaudharypoonia@gmail.com>"]
+readme = "README.md"
+packages = [{include = "app"}]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.111.0"
+uvicorn = "^0.29.0"
+pydantic-settings = "^2.2.1"
+langchain = "^0.1.16"
+langchain-community = "^0.0.34"
+langchain-groq = "^0.1.0"
+langchain-google-genai = "^1.0.1"
+redis = "^5.0.3"
+psycopg2-binary = "^2.9.9"
+SQLAlchemy = "^2.0.29"
+aiokafka = "^0.10.0"
+qdrant-client = "1.9.0"
+temporalio = "^1.6.0"
+opentelemetry-api = "^1.24.0"
+opentelemetry-sdk = "^1.24.0"
+opentelemetry-exporter-otlp-proto-grpc = "^1.24.0"
+opentelemetry-instrumentation-fastapi = "^0.45b0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
